@@ -19,16 +19,19 @@ cat /output/entry.txt
 `main.py` writes one line (1-120 characters, UTF-8) to
 `/output/entry.txt`, exactly as the gate requires.
 
-## How the line was chosen
+## How the line was chosen (v2)
 
-30 candidates were written first (copywriter method: winners hide
-in 15-25), avoiding the families competitor titles already
-saturate — bowl-percent-empty, toe counting, mug pushing, hairball
-in shoe, rent due, hallway ghost. The top ten went through a
-sliced gate scored per judge criterion, never aggregate-only
-(eval-frameworks method), then the winner got a 5-pass edit. The
-joke: the cat does not want help with the spider, it wants a
-witness. Full list, scores, and edit notes:
+V1 (a spider in the tub, the cat wants a witness, not help) fell
+from 1014/3819 in round 1 to 2619/4707 in round 2, so v2 was
+built for a stronger payoff: 25 fresh candidates (copywriter
+method: winners hide in 15-25), avoiding the families competitor
+titles already saturate — bowl-percent-empty, toe counting, mug
+pushing, hairball in shoe, rent due, hallway ghost. The finalists
+went through a sliced gate scored per judge criterion against the
+v1 baseline, never aggregate-only (eval-frameworks method), then
+the winner got a 5-pass edit. The joke: the cat confesses to
+licking the butter again, refuses to apologize, and recruits its
+human into the cover-up. Full list, scores, and edit notes:
 [CANDIDATES.md](CANDIDATES.md).
 
 ## License
