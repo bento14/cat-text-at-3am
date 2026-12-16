@@ -1,25 +1,28 @@
-"""The Funniest One-Line Text From Your Cat at 3 A.M. (make.fun).
+"""The Funniest One-Line Text From Your Cat at 3 A.M. (make.fun), v2.
 
 Writes the single-line cat text to /output/entry.txt.
 Gate: UTF-8 text, 1-120 characters, one line, not only white space.
 
-Chosen from 30 candidates with a sliced gate per judge criterion
-(premise, payoff, human text voice, originality, specific/surprising)
-and a 5-pass edit: see CANDIDATES.md. Competitor-saturated families
-(bowl-percent-empty, toe counting, mug pushing, hairball, rent due,
-hallway ghost) were avoided; the winner's joke is that the cat does
-not want help, it wants a witness.
+V2 because v1 (spider in the tub, need a witness) fell from
+1014/3819 in round 1 to 2619/4707 in round 2: dry and clever, but
+a mild laugh and no cat crime. Chosen from 25 fresh candidates
+with a sliced gate per judge criterion (premise, payoff, human
+text voice, originality, specific/surprising) scored against the
+v1 baseline, then a 5-pass edit: see CANDIDATES.md. The joke is
+a confession with no remorse that recruits the human into the
+cover-up before breakfast exposes it.
 """
 
 import os
 
-# 5-pass edit, power pass: "in the tub" makes the scene visual, and
-# past-tense "was brave" implies the brave part is already over —
-# the 3 A.M. emergency is documentation, not danger. Read aloud,
-# the dash is the beat before the real ask lands.
+# 5-pass edit, voice pass: read aloud, the comma version reads
+# written; full-stop fragments read texted at 3 A.M. "again" stays
+# (a history of prior warnings), "just" stays (the ask must sound
+# small), and "act surprised" beats "say nothing" because acting
+# is a performance the human owes the cat. 89 characters.
 LINE = (
-    "u up? i found a spider in the tub and i need a witness, "
-    "not help — just someone to confirm i was brave"
+    "u up? i licked the butter again. not sorry. "
+    "i just need you to act surprised at breakfast"
 )
 
 
